@@ -17,7 +17,15 @@ Here are some ideas to get you started:
 
 ***
 
-I am Eu Lee, an ex-chemical engineer currently pursuing the world of tech. I am currently a 42 Kuala Lumpur Cadet that has just completed the common core and is thinking  I am in the midst of my journey to find what I find the most interesting to pursue.
+Welcome to my page! I am Eu Lee. I am currently a Full-Stack Software Engineer with a background in Chemical Engineering and a passion for building software that solves real-world problems.
+
+My journey into tech started with a curiosity about programming, which eventually led me to pursue software engineering professionally. Since then, I've been working across backend and frontend development, building business applications, integrating APIs, and working with cloud technologies.
+
+My day-to-day work primarily revolves around PHP, Laravel, JavaScript, Vue.js, React, Python, and SQL. I've also had the opportunity to work with AWS services, develop integrations, and tackle challenges involving application performance, infrastructure, and system reliability.
+
+Outside of work, I enjoy exploring new technologies, experimenting with side projects, and continuously learning how things work under the hood.
+
+Always curious, always building, and always learning. STAY HARD !
 
 ***
 
