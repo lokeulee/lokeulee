@@ -17,15 +17,23 @@ Here are some ideas to get you started:
 
 ***
 
-Welcome to my page! I am Eu Lee. I am currently a Full-Stack Software Engineer with a background in Chemical Engineering and a passion for building software that solves real-world problems.
+Welcome to my page, I am Eu Lee. I am a Full-Stack Software Engineer who started my journey in Chemical Engineering. It's strange how life unfolds in ways we never expect.
 
-My journey into tech started with a curiosity about programming, which eventually led me to pursue software engineering professionally. Since then, I've been working across backend and frontend development, building business applications, integrating APIs, and working with cloud technologies.
+What started the change was me just exploring what life has to offer, is there anything else I could do? Lo and behold, I am currently working in a different industry working in tech.  
 
-My day-to-day work primarily revolves around PHP, Laravel, JavaScript, Vue.js, React, Python, and SQL. I've also had the opportunity to work with AWS services, develop integrations, and tackle challenges involving application performance, infrastructure, and system reliability.
+I am currently working with PHP, Laravel and JavaScript, while continuously exploring new technologies, cloud infrastructure and different areas of software engineering.
 
-Outside of work, I enjoy exploring new technologies, experimenting with side projects, and continuously learning how things work under the hood.
+Beyond the keyboard, I'm someone who enjoys exploring, learning and challenging myself which got me into software development in the first place. You'll often find me running, hitting the trails, hiking or simply discovering something new.
 
 Always curious, always building, and always learning. STAY HARD !
+
+## A reminder to myself
+
+> Every step is evidence the story in your mind is not true.
+>
+> **Forward. Forward!**
+>
+> — Max Dowdle
 
 ***
 
