@@ -23,9 +23,9 @@ What started the change was me just exploring what life has to offer, is there a
 
 I am currently working with PHP, Laravel and JavaScript, while continuously exploring new technologies, cloud infrastructure and different areas of software engineering.
 
-Beyond the keyboard, I'm someone who enjoys exploring, learning and challenging myself which got me into software development in the first place. You'll often find me running, hitting the trails, hiking or simply discovering something new.
+Beyond the keyboard, I'm someone who enjoys exploring, learning and challenging myself which got me into software development in the first place. You'll often find me running, hitting the trails, hiking or simply discovering something new. I am sort of a glutton myself so I guess the cardio pays off eh?
 
-Always curious, always building, and always learning. STAY HARD !
+Always curious, always building, and always learning, not only in code but also in life. STAY HARD !
 
 ## A reminder to myself
 
