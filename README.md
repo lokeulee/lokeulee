@@ -88,6 +88,11 @@ Always curious, always building, and always learning. STAY HARD !
 ![Amazon EventBridge](https://img.shields.io/badge/Amazon_EventBridge-FF4F8B?style=for-the-badge&logo=amazoneventbridge&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+### 📊 Libraries & Data Processing
+
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![Handsontable](https://img.shields.io/badge/Handsontable-1E88E5?style=for-the-badge&logo=handsontable&logoColor=white)
+
 ### 🔧 Tools & Development
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
