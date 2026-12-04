@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 Welcome to my page, I am Eu Lee. I am a Full-Stack Software Engineer who started my journey in Chemical Engineering. It's strange how life unfolds in ways we never expect.
 
-What started the change was me just exploring what life has to offer, is there anything else I could do? Lo and behold, I am currently working in a different industry working in tech.  
+What started the change was me just exploring what life has to offer, is there anything else I could do? Lo and behold, I am currently working in tech.  
 
 I am currently working with PHP, Laravel and JavaScript, while continuously exploring new technologies, cloud infrastructure and different areas of software engineering.
 
